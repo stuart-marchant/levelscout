@@ -600,6 +600,8 @@ function LS.ApplyBlizzTracker()
 end
 
 function LS.GetUI() return ui end
+LS.SetWaypoint = function(loc, title) return setWaypoint(loc, title) end
+LS.UiMapFor = function(areaId) return uiMapFor(areaId) end
 function LS.ApplyLock() if F then applyLock() end end
 function LS.SetTrackerShown(v)
     if not F then return end

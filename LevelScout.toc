@@ -2,7 +2,7 @@
 ## Title: LevelScout
 ## Notes: Leveling quest tracker: real XP rewards, turn-in locations, Questie pickups, zone suggestions and chat quest-link tags. /scout
 ## Author: Stuart + Claude
-## Version: 0.4.0
+## Version: 0.5.0
 ## IconTexture: Interface\Icons\INV_Misc_Spyglass_02
 ## AddonCompartmentFunc: LevelScout_OnCompartmentClick
 ## OptionalDeps: Questie
@@ -11,4 +11,5 @@
 LevelScout.lua
 Tracker.lua
 Chat.lua
+Dungeon.lua
 Options.lua

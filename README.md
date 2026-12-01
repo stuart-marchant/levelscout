@@ -15,6 +15,16 @@ Quest XP shown in gray after a quest (for example `+3.2k`) is the XP from the qu
 
 It also **tags quest links in chat**: when someone posts a quest in General or LFG and you're on it, the link gets a green check and your progress, like `[ON QUEST 2/15]`. No tag means you don't have it (or you've already done it).
 
+### Dungeon prep
+
+`/scout dungeon <name>` (for example `/scout dungeon maraudon`; part of a name is enough) opens a separate window listing every quest for that dungeon, wherever it starts:
+
+- **In your log**, with objective progress.
+- **Pick up now**, nearest quest giver first, with zone and coordinates. Quests that start from an item dropped inside the dungeon are listed too.
+- **Not available yet**, with the pre-quest you still need or the level required.
+
+It also shows the dungeon entrance. Click any row for a waypoint. The window updates as you pick up quests and reopens after a `/reload`. `/scout dungeon` on its own closes it. It needs Questie.
+
 ## Install
 
 1. Download the repository (**Code → Download ZIP**, or `git clone`).

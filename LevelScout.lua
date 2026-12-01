@@ -12,7 +12,7 @@
 -- some Classic globals are missing, some values can be "secret".
 
 local ADDON = ...
-local VERSION = "0.4.0"
+local VERSION = "0.5.0"
 local LS = {}
 _G.LevelScout = LS
 
@@ -717,7 +717,7 @@ SlashCmdList.LEVELSCOUT = function(arg)
     elseif LS.SlashExtra and LS.SlashExtra(arg) then
         -- handled by Tracker.lua
     else
-        msg("/scout [scan|zones|status|reset|ui|config|lock|compact|resetui]")
+        msg("/scout [scan|zones|status|reset|ui|config|lock|compact|resetui|dungeon <name>]")
     end
 end
 
